@@ -1,0 +1,26 @@
+# Configuration Render (Blueprint) : Render → New → Blueprint → choisir le dépôt GitHub.
+# Version GRATUITE (essai) : les données sont effacées à chaque redémarrage / mise en veille.
+services:
+  - type: web
+    name: dovv-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: ADMIN_PIN
+        sync: false          # Render vous demandera la valeur
+      - key: TOKEN_SECRET
+        generateValue: true  # généré automatiquement
+      - key: ALLOWED_ORIGINS
+        sync: false          # ex. https://mon-site.netlify.app,https://mon-admin.netlify.app
+
+# Version PAYANTE avec disque (données conservées) : remplacer "plan: free" par "plan: starter",
+# ajouter sous le service les lignes suivantes, et définir DATA_FILE=/var/data/db.json :
+#    disk:
+#      name: data
+#      mountPath: /var/data
+#      sizeGB: 1

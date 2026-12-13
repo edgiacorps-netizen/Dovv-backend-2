@@ -1,0 +1,1494 @@
+{
+ "cats": [
+  {
+   "id": "alim",
+   "n": "Alimentation",
+   "subs": [
+    "Épicerie",
+    "Fruits & légumes",
+    "Produits frais",
+    "Surgelés",
+    "Boissons"
+   ]
+  },
+  {
+   "id": "tech",
+   "n": "Électronique & téléphonie",
+   "subs": [
+    "Smartphones",
+    "Ordinateurs",
+    "Tablettes",
+    "Téléviseurs",
+    "Audio",
+    "Accessoires"
+   ]
+  },
+  {
+   "id": "elec",
+   "n": "Électroménager",
+   "subs": [
+    "Froid",
+    "Cuisine",
+    "Entretien du linge",
+    "Ventilation"
+   ]
+  },
+  {
+   "id": "sport",
+   "n": "Sport",
+   "subs": [
+    "Ballons",
+    "Chaussures & tenues",
+    "Fitness"
+   ]
+  },
+  {
+   "id": "maison",
+   "n": "Maison & déco",
+   "subs": [
+    "Literie",
+    "Vaisselle",
+    "Éclairage",
+    "Entretien"
+   ]
+  },
+  {
+   "id": "beaute",
+   "n": "Beauté & hygiène",
+   "subs": [
+    "Parfums",
+    "Soins",
+    "Savons & hygiène"
+   ]
+  },
+  {
+   "id": "boul",
+   "n": "Boulangerie & pâtisserie",
+   "subs": [
+    "Pains",
+    "Viennoiseries",
+    "Gâteaux & pâtisseries"
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": 1,
+   "n": "Riz parfumé",
+   "cat": "alim",
+   "sub": "Épicerie",
+   "brand": "DÔVV Sélection",
+   "p": 6500,
+   "old": 0,
+   "u": "Sac 5 kg",
+   "tag": "nouveau",
+   "pop": 95,
+   "kw": "rice",
+   "specs": [
+    [
+     "Origine",
+     "Importé"
+    ],
+    [
+     "Conditionnement",
+     "5 kg"
+    ]
+   ],
+   "rating": "4,3",
+   "stock": 3,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 2,
+   "n": "Huile végétale",
+   "cat": "alim",
+   "sub": "Épicerie",
+   "brand": "DÔVV Sélection",
+   "p": 1800,
+   "old": 2100,
+   "u": "Bouteille 1 L",
+   "tag": "",
+   "pop": 88,
+   "kw": "oil",
+   "specs": [
+    [
+     "Type",
+     "Végétale raffinée"
+    ],
+    [
+     "Volume",
+     "1 L"
+    ]
+   ],
+   "rating": "4,6",
+   "stock": 14,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 3,
+   "n": "Spaghetti",
+   "cat": "alim",
+   "sub": "Épicerie",
+   "brand": "DÔVV Sélection",
+   "p": 650,
+   "old": 0,
+   "u": "Paquet 500 g",
+   "tag": "",
+   "pop": 70,
+   "kw": "spaghetti",
+   "specs": [
+    [
+     "Type",
+     "Pâtes sèches"
+    ],
+    [
+     "Poids",
+     "500 g"
+    ]
+   ],
+   "rating": "4,9",
+   "stock": 25,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 4,
+   "n": "Farine de blé",
+   "cat": "alim",
+   "sub": "Épicerie",
+   "brand": "DÔVV Sélection",
+   "p": 900,
+   "old": 0,
+   "u": "Sachet 1 kg",
+   "tag": "",
+   "pop": 60,
+   "kw": "flour",
+   "specs": [
+    [
+     "Type",
+     "Froment"
+    ],
+    [
+     "Poids",
+     "1 kg"
+    ]
+   ],
+   "rating": "4,5",
+   "stock": 36,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 5,
+   "n": "Lait entier",
+   "cat": "alim",
+   "sub": "Produits frais",
+   "brand": "DÔVV Sélection",
+   "p": 1100,
+   "old": 0,
+   "u": "Bouteille 1 L",
+   "tag": "",
+   "pop": 75,
+   "kw": "milk",
+   "specs": [
+    [
+     "Type",
+     "Lait entier"
+    ],
+    [
+     "Volume",
+     "1 L"
+    ]
+   ],
+   "rating": "4,8",
+   "stock": 9,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 6,
+   "n": "Bananes fraîches",
+   "cat": "alim",
+   "sub": "Fruits & légumes",
+   "brand": "Producteurs partenaires",
+   "p": 900,
+   "old": 0,
+   "u": "Régime",
+   "tag": "nouveau",
+   "pop": 82,
+   "kw": "banana",
+   "specs": [
+    [
+     "Origine",
+     "Locale"
+    ],
+    [
+     "Conservation",
+     "Température ambiante"
+    ]
+   ],
+   "rating": "4,4",
+   "stock": 20,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 7,
+   "n": "Tomates fraîches",
+   "cat": "alim",
+   "sub": "Fruits & légumes",
+   "brand": "Producteurs partenaires",
+   "p": 1200,
+   "old": 0,
+   "u": "Lot 1 kg",
+   "tag": "",
+   "pop": 65,
+   "kw": "tomato",
+   "specs": [
+    [
+     "Origine",
+     "Locale"
+    ],
+    [
+     "Poids",
+     "1 kg"
+    ]
+   ],
+   "rating": "4,7",
+   "stock": 31,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 8,
+   "n": "Poulet entier surgelé",
+   "cat": "alim",
+   "sub": "Surgelés",
+   "brand": "DÔVV Sélection",
+   "p": 4500,
+   "old": 5200,
+   "u": "1,2 kg",
+   "tag": "",
+   "pop": 58,
+   "kw": "chicken",
+   "specs": [
+    [
+     "Conservation",
+     "Surgelé -18 °C"
+    ],
+    [
+     "Poids",
+     "1,2 kg"
+    ]
+   ],
+   "rating": "4,3",
+   "stock": 4,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 9,
+   "n": "Jus de fruits",
+   "cat": "alim",
+   "sub": "Boissons",
+   "brand": "DÔVV Sélection",
+   "p": 1200,
+   "old": 0,
+   "u": "Bouteille 1 L",
+   "tag": "",
+   "pop": 72,
+   "kw": "juice",
+   "specs": [
+    [
+     "Volume",
+     "1 L"
+    ],
+    [
+     "Type",
+     "Jus de fruits"
+    ]
+   ],
+   "rating": "4,6",
+   "stock": 15,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 10,
+   "n": "Eau minérale",
+   "cat": "alim",
+   "sub": "Boissons",
+   "brand": "DÔVV Sélection",
+   "p": 2400,
+   "old": 0,
+   "u": "Pack de 6 × 1,5 L",
+   "tag": "",
+   "pop": 90,
+   "kw": "water",
+   "specs": [
+    [
+     "Volume",
+     "6 × 1,5 L"
+    ],
+    [
+     "Type",
+     "Eau plate"
+    ]
+   ],
+   "rating": "4,9",
+   "stock": 26,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 11,
+   "n": "Samsung Galaxy A15",
+   "cat": "tech",
+   "sub": "Smartphones",
+   "brand": "Samsung",
+   "p": 95000,
+   "old": 110000,
+   "u": "Smartphone",
+   "tag": "nouveau",
+   "pop": 98,
+   "kw": "smartphone",
+   "specs": [
+    [
+     "Marque",
+     "Samsung"
+    ],
+    [
+     "Modèle",
+     "Galaxy A15"
+    ],
+    [
+     "Stockage",
+     "128 Go"
+    ],
+    [
+     "RAM",
+     "4 Go"
+    ],
+    [
+     "Écran",
+     "6,5″ AMOLED"
+    ],
+    [
+     "Connectivité",
+     "4G, Wi-Fi, Bluetooth"
+    ],
+    [
+     "Couleur",
+     "Noir/Bleu/Vert"
+    ]
+   ],
+   "rating": "4,5",
+   "stock": 37,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 12,
+   "n": "Xiaomi Redmi 13C",
+   "cat": "tech",
+   "sub": "Smartphones",
+   "brand": "Xiaomi",
+   "p": 82000,
+   "old": 0,
+   "u": "Smartphone",
+   "tag": "",
+   "pop": 91,
+   "kw": "smartphone",
+   "specs": [
+    [
+     "Marque",
+     "Xiaomi"
+    ],
+    [
+     "Modèle",
+     "Redmi 13C"
+    ],
+    [
+     "Stockage",
+     "128 Go"
+    ],
+    [
+     "RAM",
+     "4 Go"
+    ],
+    [
+     "Écran",
+     "6,74″ LCD"
+    ],
+    [
+     "Connectivité",
+     "4G, Wi-Fi, Bluetooth"
+    ],
+    [
+     "Couleur",
+     "Noir/Bleu/Vert"
+    ]
+   ],
+   "rating": "4,8",
+   "stock": 10,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 13,
+   "n": "Tecno Spark 20",
+   "cat": "tech",
+   "sub": "Smartphones",
+   "brand": "Tecno",
+   "p": 88000,
+   "old": 0,
+   "u": "Smartphone",
+   "tag": "nouveau",
+   "pop": 86,
+   "kw": "smartphone",
+   "specs": [
+    [
+     "Marque",
+     "Tecno"
+    ],
+    [
+     "Modèle",
+     "Spark 20"
+    ],
+    [
+     "Stockage",
+     "128 Go"
+    ],
+    [
+     "RAM",
+     "8 Go"
+    ],
+    [
+     "Écran",
+     "6,56″ LCD"
+    ],
+    [
+     "Connectivité",
+     "4G, Wi-Fi, Bluetooth"
+    ],
+    [
+     "Couleur",
+     "Noir/Bleu"
+    ]
+   ],
+   "rating": "4,4",
+   "stock": 21,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 14,
+   "n": "Infinix Hot 40i",
+   "cat": "tech",
+   "sub": "Smartphones",
+   "brand": "Infinix",
+   "p": 79000,
+   "old": 89000,
+   "u": "Smartphone",
+   "tag": "",
+   "pop": 80,
+   "kw": "smartphone",
+   "specs": [
+    [
+     "Marque",
+     "Infinix"
+    ],
+    [
+     "Modèle",
+     "Hot 40i"
+    ],
+    [
+     "Stockage",
+     "128 Go"
+    ],
+    [
+     "RAM",
+     "4 Go"
+    ],
+    [
+     "Écran",
+     "6,56″ LCD"
+    ],
+    [
+     "Connectivité",
+     "4G, Wi-Fi, Bluetooth"
+    ],
+    [
+     "Couleur",
+     "Noir/Vert"
+    ]
+   ],
+   "rating": "4,7",
+   "stock": 32,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 15,
+   "n": "Apple iPhone 13",
+   "cat": "tech",
+   "sub": "Smartphones",
+   "brand": "Apple",
+   "p": 420000,
+   "old": 0,
+   "u": "Smartphone",
+   "tag": "",
+   "pop": 84,
+   "kw": "iphone",
+   "specs": [
+    [
+     "Marque",
+     "Apple"
+    ],
+    [
+     "Modèle",
+     "iPhone 13"
+    ],
+    [
+     "Stockage",
+     "128 Go"
+    ],
+    [
+     "RAM",
+     "4 Go"
+    ],
+    [
+     "Écran",
+     "6,1″ OLED"
+    ],
+    [
+     "Connectivité",
+     "5G, Wi-Fi, Bluetooth"
+    ],
+    [
+     "Couleur",
+     "Minuit/Bleu/Rose"
+    ]
+   ],
+   "rating": "4,3",
+   "stock": 5,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 16,
+   "n": "Itel A60s",
+   "cat": "tech",
+   "sub": "Smartphones",
+   "brand": "Itel",
+   "p": 49000,
+   "old": 0,
+   "u": "Smartphone",
+   "tag": "",
+   "pop": 62,
+   "kw": "phone",
+   "specs": [
+    [
+     "Marque",
+     "Itel"
+    ],
+    [
+     "Modèle",
+     "A60s"
+    ],
+    [
+     "Stockage",
+     "64 Go"
+    ],
+    [
+     "RAM",
+     "2 Go"
+    ],
+    [
+     "Écran",
+     "6,6″ LCD"
+    ],
+    [
+     "Connectivité",
+     "4G, Wi-Fi, Bluetooth"
+    ],
+    [
+     "Couleur",
+     "Noir/Bleu"
+    ]
+   ],
+   "rating": "4,6",
+   "stock": 16,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 17,
+   "n": "Lenovo IdeaPad 3 15″",
+   "cat": "tech",
+   "sub": "Ordinateurs",
+   "brand": "Lenovo",
+   "p": 285000,
+   "old": 315000,
+   "u": "Ordinateur portable",
+   "tag": "",
+   "pop": 77,
+   "kw": "laptop",
+   "specs": [
+    [
+     "Marque",
+     "Lenovo"
+    ],
+    [
+     "Processeur",
+     "Intel Core i3"
+    ],
+    [
+     "RAM",
+     "8 Go"
+    ],
+    [
+     "Stockage",
+     "256 Go SSD"
+    ],
+    [
+     "Écran",
+     "15,6″ Full HD"
+    ],
+    [
+     "Connectivité",
+     "Wi-Fi, Bluetooth"
+    ]
+   ],
+   "rating": "4,9",
+   "stock": 27,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 18,
+   "n": "Écouteurs Bluetooth sans fil",
+   "cat": "tech",
+   "sub": "Audio",
+   "brand": "Marque d’exemple",
+   "p": 12000,
+   "old": 15000,
+   "u": "Paire",
+   "tag": "",
+   "pop": 69,
+   "kw": "earbuds",
+   "specs": [
+    [
+     "Connectivité",
+     "Bluetooth 5"
+    ],
+    [
+     "Autonomie",
+     "jusqu’à 20 h avec boîtier"
+    ],
+    [
+     "Couleur",
+     "Noir/Blanc"
+    ]
+   ],
+   "rating": "4,5",
+   "stock": 38,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 19,
+   "n": "Enceinte Bluetooth portable",
+   "cat": "tech",
+   "sub": "Audio",
+   "brand": "Marque d’exemple",
+   "p": 25000,
+   "old": 0,
+   "u": "Unité",
+   "tag": "nouveau",
+   "pop": 66,
+   "kw": "speaker",
+   "specs": [
+    [
+     "Connectivité",
+     "Bluetooth"
+    ],
+    [
+     "Autonomie",
+     "jusqu’à 10 h"
+    ],
+    [
+     "Couleur",
+     "Noir/Bleu"
+    ]
+   ],
+   "rating": "4,8",
+   "stock": 11,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 20,
+   "n": "Batterie externe 20 000 mAh",
+   "cat": "tech",
+   "sub": "Accessoires",
+   "brand": "Marque d’exemple",
+   "p": 18000,
+   "old": 0,
+   "u": "Unité",
+   "tag": "",
+   "pop": 74,
+   "kw": "powerbank",
+   "specs": [
+    [
+     "Capacité",
+     "20 000 mAh"
+    ],
+    [
+     "Ports",
+     "USB-A, USB-C"
+    ],
+    [
+     "Couleur",
+     "Noir/Blanc"
+    ]
+   ],
+   "rating": "4,4",
+   "stock": 22,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 21,
+   "n": "Réfrigérateur 2 portes 250 L",
+   "cat": "elec",
+   "sub": "Froid",
+   "brand": "Marque d’exemple",
+   "p": 265000,
+   "old": 295000,
+   "u": "Réfrigérateur",
+   "tag": "",
+   "pop": 79,
+   "kw": "refrigerator",
+   "specs": [
+    [
+     "Capacité",
+     "250 L"
+    ],
+    [
+     "Type",
+     "2 portes"
+    ],
+    [
+     "Couleur",
+     "Gris"
+    ]
+   ],
+   "rating": "4,7",
+   "stock": 33,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 22,
+   "n": "Congélateur coffre 200 L",
+   "cat": "elec",
+   "sub": "Froid",
+   "brand": "Marque d’exemple",
+   "p": 185000,
+   "old": 0,
+   "u": "Congélateur",
+   "tag": "",
+   "pop": 55,
+   "kw": "freezer",
+   "specs": [
+    [
+     "Capacité",
+     "200 L"
+    ],
+    [
+     "Type",
+     "Coffre"
+    ],
+    [
+     "Couleur",
+     "Blanc"
+    ]
+   ],
+   "rating": "4,3",
+   "stock": 6,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 23,
+   "n": "Mixeur 1,5 L",
+   "cat": "elec",
+   "sub": "Cuisine",
+   "brand": "Marque d’exemple",
+   "p": 22000,
+   "old": 0,
+   "u": "Mixeur",
+   "tag": "",
+   "pop": 64,
+   "kw": "blender",
+   "specs": [
+    [
+     "Capacité",
+     "1,5 L"
+    ],
+    [
+     "Puissance",
+     "600 W"
+    ]
+   ],
+   "rating": "4,6",
+   "stock": 17,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 24,
+   "n": "Micro-ondes 20 L",
+   "cat": "elec",
+   "sub": "Cuisine",
+   "brand": "Marque d’exemple",
+   "p": 58000,
+   "old": 65000,
+   "u": "Micro-ondes",
+   "tag": "",
+   "pop": 61,
+   "kw": "microwave",
+   "specs": [
+    [
+     "Capacité",
+     "20 L"
+    ],
+    [
+     "Puissance",
+     "700 W"
+    ]
+   ],
+   "rating": "4,9",
+   "stock": 28,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 25,
+   "n": "Ventilateur sur pied",
+   "cat": "elec",
+   "sub": "Ventilation",
+   "brand": "Marque d’exemple",
+   "p": 24000,
+   "old": 0,
+   "u": "Ventilateur",
+   "tag": "nouveau",
+   "pop": 83,
+   "kw": "fan",
+   "specs": [
+    [
+     "Hauteur",
+     "réglable"
+    ],
+    [
+     "Vitesses",
+     "3"
+    ],
+    [
+     "Puissance",
+     "50 W"
+    ]
+   ],
+   "rating": "4,5",
+   "stock": 39,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 26,
+   "n": "Fer à repasser vapeur",
+   "cat": "elec",
+   "sub": "Entretien du linge",
+   "brand": "Marque d’exemple",
+   "p": 14500,
+   "old": 0,
+   "u": "Fer",
+   "tag": "",
+   "pop": 57,
+   "kw": "ironing",
+   "specs": [
+    [
+     "Puissance",
+     "2000 W"
+    ],
+    [
+     "Fonction",
+     "Vapeur"
+    ]
+   ],
+   "rating": "4,8",
+   "stock": 12,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 27,
+   "n": "Ballon de football T5",
+   "cat": "sport",
+   "sub": "Ballons",
+   "brand": "Marque d’exemple",
+   "p": 9500,
+   "old": 0,
+   "u": "Ballon",
+   "tag": "",
+   "pop": 78,
+   "kw": "football",
+   "specs": [
+    [
+     "Taille",
+     "5"
+    ],
+    [
+     "Usage",
+     "Terrain et loisirs"
+    ]
+   ],
+   "rating": "4,4",
+   "stock": 23,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 28,
+   "n": "Ballon de basketball T7",
+   "cat": "sport",
+   "sub": "Ballons",
+   "brand": "Marque d’exemple",
+   "p": 11000,
+   "old": 0,
+   "u": "Ballon",
+   "tag": "",
+   "pop": 59,
+   "kw": "basketball",
+   "specs": [
+    [
+     "Taille",
+     "7"
+    ],
+    [
+     "Usage",
+     "Intérieur et extérieur"
+    ]
+   ],
+   "rating": "4,7",
+   "stock": 34,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 29,
+   "n": "Chaussures de running",
+   "cat": "sport",
+   "sub": "Chaussures & tenues",
+   "brand": "Marque d’exemple",
+   "p": 28000,
+   "old": 34000,
+   "u": "Paire",
+   "tag": "nouveau",
+   "pop": 81,
+   "kw": "sneakers",
+   "specs": [
+    [
+     "Usage",
+     "Course à pied"
+    ],
+    [
+     "Tailles",
+     "39/40/41/42/43/44/45"
+    ]
+   ],
+   "rating": "4,3",
+   "stock": 7,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 30,
+   "n": "Maillot de sport",
+   "cat": "sport",
+   "sub": "Chaussures & tenues",
+   "brand": "Marque d’exemple",
+   "p": 8500,
+   "old": 0,
+   "u": "Maillot",
+   "tag": "",
+   "pop": 63,
+   "kw": "jersey",
+   "specs": [
+    [
+     "Matière",
+     "Polyester respirant"
+    ],
+    [
+     "Tailles",
+     "S/M/L/XL/XXL"
+    ]
+   ],
+   "rating": "4,6",
+   "stock": 18,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 31,
+   "n": "Haltères 2 × 5 kg",
+   "cat": "sport",
+   "sub": "Fitness",
+   "brand": "Marque d’exemple",
+   "p": 16000,
+   "old": 0,
+   "u": "Paire",
+   "tag": "",
+   "pop": 56,
+   "kw": "dumbbell",
+   "specs": [
+    [
+     "Poids",
+     "2 × 5 kg"
+    ],
+    [
+     "Revêtement",
+     "Néoprène"
+    ]
+   ],
+   "rating": "4,9",
+   "stock": 29,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 32,
+   "n": "Sac de sport 40 L",
+   "cat": "sport",
+   "sub": "Fitness",
+   "brand": "Marque d’exemple",
+   "p": 12000,
+   "old": 0,
+   "u": "Sac",
+   "tag": "",
+   "pop": 60,
+   "kw": "gymbag",
+   "specs": [
+    [
+     "Capacité",
+     "40 L"
+    ],
+    [
+     "Couleur",
+     "Noir/Bleu"
+    ]
+   ],
+   "rating": "4,5",
+   "stock": 40,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 33,
+   "n": "Matelas 140 cm",
+   "cat": "maison",
+   "sub": "Literie",
+   "brand": "Marque d’exemple",
+   "p": 120000,
+   "old": 140000,
+   "u": "Matelas",
+   "tag": "",
+   "pop": 68,
+   "kw": "mattress",
+   "specs": [
+    [
+     "Largeur",
+     "140 cm"
+    ],
+    [
+     "Type",
+     "Mousse haute densité"
+    ]
+   ],
+   "rating": "4,8",
+   "stock": 13,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 34,
+   "n": "Service de vaisselle 24 pièces",
+   "cat": "maison",
+   "sub": "Vaisselle",
+   "brand": "Marque d’exemple",
+   "p": 35000,
+   "old": 0,
+   "u": "Service",
+   "tag": "",
+   "pop": 54,
+   "kw": "dishes",
+   "specs": [
+    [
+     "Pièces",
+     "24"
+    ],
+    [
+     "Matière",
+     "Porcelaine"
+    ]
+   ],
+   "rating": "4,4",
+   "stock": 24,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 35,
+   "n": "Lampe de bureau LED",
+   "cat": "maison",
+   "sub": "Éclairage",
+   "brand": "Marque d’exemple",
+   "p": 7500,
+   "old": 0,
+   "u": "Lampe",
+   "tag": "nouveau",
+   "pop": 52,
+   "kw": "desklamp",
+   "specs": [
+    [
+     "Source",
+     "LED"
+    ],
+    [
+     "Réglage",
+     "Intensité variable"
+    ],
+    [
+     "Couleur",
+     "Blanc/Noir"
+    ]
+   ],
+   "rating": "4,7",
+   "stock": 35,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 36,
+   "n": "Détergent liquide 3 L",
+   "cat": "maison",
+   "sub": "Entretien",
+   "brand": "DÔVV Sélection",
+   "p": 4200,
+   "old": 0,
+   "u": "Bidon 3 L",
+   "tag": "",
+   "pop": 71,
+   "kw": "detergent",
+   "specs": [
+    [
+     "Volume",
+     "3 L"
+    ],
+    [
+     "Usage",
+     "Linge"
+    ]
+   ],
+   "rating": "4,3",
+   "stock": 8,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 37,
+   "n": "Eau de toilette 100 ml",
+   "cat": "beaute",
+   "sub": "Parfums",
+   "brand": "Marque d’exemple",
+   "p": 18000,
+   "old": 22000,
+   "u": "Flacon 100 ml",
+   "tag": "",
+   "pop": 73,
+   "kw": "perfume",
+   "specs": [
+    [
+     "Volume",
+     "100 ml"
+    ],
+    [
+     "Famille",
+     "Boisée"
+    ]
+   ],
+   "rating": "4,6",
+   "stock": 19,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 38,
+   "n": "Savon de toilette",
+   "cat": "beaute",
+   "sub": "Savons & hygiène",
+   "brand": "DÔVV Sélection",
+   "p": 2200,
+   "old": 0,
+   "u": "Lot de 4",
+   "tag": "",
+   "pop": 67,
+   "kw": "soap",
+   "specs": [
+    [
+     "Quantité",
+     "4 pains"
+    ],
+    [
+     "Type",
+     "Savon surgras"
+    ]
+   ],
+   "rating": "4,9",
+   "stock": 30,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 39,
+   "n": "Crème hydratante 200 ml",
+   "cat": "beaute",
+   "sub": "Soins",
+   "brand": "Marque d’exemple",
+   "p": 4800,
+   "old": 0,
+   "u": "Pot 200 ml",
+   "tag": "",
+   "pop": 64,
+   "kw": "skincare",
+   "specs": [
+    [
+     "Volume",
+     "200 ml"
+    ],
+    [
+     "Type",
+     "Visage et corps"
+    ]
+   ],
+   "rating": "4,5",
+   "stock": 3,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 40,
+   "n": "Shampoing 400 ml",
+   "cat": "beaute",
+   "sub": "Soins",
+   "brand": "Marque d’exemple",
+   "p": 3200,
+   "old": 0,
+   "u": "Flacon 400 ml",
+   "tag": "",
+   "pop": 58,
+   "kw": "shampoo",
+   "specs": [
+    [
+     "Volume",
+     "400 ml"
+    ],
+    [
+     "Type",
+     "Tous cheveux"
+    ]
+   ],
+   "rating": "4,8",
+   "stock": 14,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 41,
+   "n": "Pain de mie",
+   "cat": "boul",
+   "sub": "Pains",
+   "brand": "Boulangerie DÔVV",
+   "p": 1500,
+   "old": 0,
+   "u": "Paquet 500 g",
+   "tag": "",
+   "pop": 76,
+   "kw": "bread",
+   "specs": [
+    [
+     "Poids",
+     "500 g"
+    ],
+    [
+     "Conservation",
+     "Sec et frais"
+    ]
+   ],
+   "rating": "4,4",
+   "stock": 25,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 42,
+   "n": "Croissants",
+   "cat": "boul",
+   "sub": "Viennoiseries",
+   "brand": "Boulangerie DÔVV",
+   "p": 2000,
+   "old": 0,
+   "u": "Lot de 4",
+   "tag": "nouveau",
+   "pop": 85,
+   "kw": "croissant",
+   "specs": [
+    [
+     "Quantité",
+     "4"
+    ],
+    [
+     "Type",
+     "Pur beurre"
+    ]
+   ],
+   "rating": "4,7",
+   "stock": 36,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 43,
+   "n": "Gâteau au chocolat",
+   "cat": "boul",
+   "sub": "Gâteaux & pâtisseries",
+   "brand": "Boulangerie DÔVV",
+   "p": 6500,
+   "old": 0,
+   "u": "Gâteau 6 parts",
+   "tag": "",
+   "pop": 70,
+   "kw": "cake",
+   "specs": [
+    [
+     "Parts",
+     "6"
+    ],
+    [
+     "Type",
+     "Chocolat"
+    ]
+   ],
+   "rating": "4,3",
+   "stock": 9,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 44,
+   "n": "Éclairs",
+   "cat": "boul",
+   "sub": "Gâteaux & pâtisseries",
+   "brand": "Boulangerie DÔVV",
+   "p": 3000,
+   "old": 0,
+   "u": "Lot de 4",
+   "tag": "",
+   "pop": 62,
+   "kw": "eclair",
+   "specs": [
+    [
+     "Quantité",
+     "4"
+    ],
+    [
+     "Type",
+     "Chocolat ou café"
+    ]
+   ],
+   "rating": "4,6",
+   "stock": 20,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 45,
+   "n": "Téléviseur 43″ Full HD",
+   "cat": "tech",
+   "sub": "Téléviseurs",
+   "brand": "Marque d’exemple",
+   "p": 215000,
+   "old": 240000,
+   "u": "Téléviseur",
+   "tag": "",
+   "pop": 82,
+   "kw": "television",
+   "specs": [
+    [
+     "Taille",
+     "43″"
+    ],
+    [
+     "Résolution",
+     "Full HD"
+    ],
+    [
+     "Connectivité",
+     "HDMI, USB, Wi-Fi"
+    ]
+   ],
+   "rating": "4,9",
+   "stock": 31,
+   "hidden": false,
+   "img": ""
+  },
+  {
+   "id": 46,
+   "n": "Tablette 10″",
+   "cat": "tech",
+   "sub": "Tablettes",
+   "brand": "Marque d’exemple",
+   "p": 98000,
+   "old": 0,
+   "u": "Tablette",
+   "tag": "",
+   "pop": 65,
+   "kw": "tablet",
+   "specs": [
+    [
+     "Écran",
+     "10″"
+    ],
+    [
+     "Stockage",
+     "64 Go"
+    ],
+    [
+     "RAM",
+     "4 Go"
+    ],
+    [
+     "Connectivité",
+     "Wi-Fi, Bluetooth"
+    ]
+   ],
+   "rating": "4,5",
+   "stock": 4,
+   "hidden": false,
+   "img": ""
+  }
+ ]
+}

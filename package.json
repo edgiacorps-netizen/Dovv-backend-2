@@ -1,0 +1,8 @@
+{
+  "name": "dovv-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DÔVV DIGITAL : backend, site public et site d'administration (aucune dépendance)",
+  "scripts": { "start": "node server.js", "seed-info": "echo seed-catalog.json est fourni" },
+  "engines": { "node": ">=18" }
+}
